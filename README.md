@@ -1,53 +1,38 @@
 # Hi, I'm Balaji 👋
 
-### Data Scientist | Machine Learning | Exploring AI & Generative AI
+### Data Scientist | Machine Learning | Real World Evidence | AI
 
-I build practical projects in Data Science, Machine Learning, Deep Learning and Generative AI. My focus is on developing end-to-end solutions, experimenting with modern AI technologies and continuously improving my engineering skills.
+I build practical projects in Data Science, Machine Learning, Deep Learning and AI, with a focus on end-to-end solutions and continuously improving my engineering skills.
+
+🌐 **Portfolio:** https://balajiravi12122000-cyber.github.io/
+💻 **GitHub:** https://github.com/balajiravi12122000-cyber
 
 ---
 
 ## 🚀 Featured Projects
 
-| # | Project | Technologies |
+| # | Project | Description |
 |---|---|---|
-| 1 | [Customer Churn Prediction](https://github.com/balajiravi12122000-cyber/customer-churn-prediction) | Python, Machine Learning, XGBoost, SHAP |
-| 2 | [Retail Sales Forecasting & Inventory Optimization](https://github.com/balajiravi12122000-cyber/retail-sales-forecasting-inventory-optimization) | Python, Random Forest, Gradient Boosting |
-| 3 | [Enterprise RAG Intelligent Knowledge Assistant](https://github.com/balajiravi12122000-cyber/enterprise-rag-intelligent-knowledge-assistant) | Python, Gemini, RAG, LangGraph, Qdrant |
-| 4 | [AI-Based Violence Detection System](https://github.com/balajiravi12122000-cyber/ai-based-violence-detection-system) | Python, OpenCV, TensorFlow, MobileNetV2, GRU |
-| 5 | [AI-Based Disease Risk Prediction](https://github.com/balajiravi12122000-cyber/-ai-based-disease-risk-prediction) | Python, Scikit-learn, XGBoost, SHAP |
+| 1 | [Pfizer RWE SAS Analytics](https://github.com/balajiravi12122000-cyber/pfizer-rwe-sas-analytics) | Real-world evidence (RWE) analytics using SAS |
+| 2 | [Delivery Time Prediction](https://github.com/balajiravi12122000-cyber/delivery-time-prediction) | Machine learning model to predict delivery time |
+| 3 | [RFE Feature Selection](https://github.com/balajiravi12122000-cyber/rfe-feature-selection) | Recursive Feature Elimination for feature selection |
+| 4 | [Waste Classification CNN](https://github.com/balajiravi12122000-cyber/waste-classification-cnn) | Waste image classification using a CNN |
+| 5 | [Waste Augmentation CNN](https://github.com/balajiravi12122000-cyber/waste-augmentation-cnn) | Waste classification CNN improved with data augmentation |
+| 6 | [Stock Price Prediction RNN/LSTM/GRU](https://github.com/balajiravi12122000-cyber/stock-price-prediction-rnn-lstm-gru) | Stock price prediction comparing RNN, LSTM and GRU |
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, SQL
+**Programming:** Python, SQL, SAS
 
 **Data Science:** Pandas, NumPy, Matplotlib, Scikit-learn
 
 **Machine Learning:** Regression, Classification, Random Forest, XGBoost, Model Evaluation
 
-**Deep Learning:** TensorFlow, Keras, CNN, GRU
+**Deep Learning:** TensorFlow, Keras, CNN, RNN, LSTM, GRU
 
-**Generative AI:** LLMs, Retrieval-Augmented Generation (RAG), LangChain, LangGraph, Prompt Engineering
-
-**Tools & Platforms:** Google Colab, Jupyter Notebook, Git, GitHub
-
----
-
-## 🎯 Current Focus
-
-- Advancing Machine Learning and Deep Learning skills
-- Building practical Generative AI and RAG applications
-- Exploring Agentic AI architectures
-- Developing reproducible, well-documented AI projects
-
----
-
-## 📊 GitHub
-
-Explore my repositories and follow my development journey:
-
-[GitHub Profile](https://github.com/balajiravi12122000-cyber)
+**Tools & Platforms:** Jupyter Notebook, Google Colab, Git, GitHub
 
 ---
 
